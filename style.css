@@ -1,0 +1,214 @@
+.{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #f7f5f0;
+    color: #333333;
+    font-family:'Open Sans';
+    line-height: 1.7svi;
+}
+
+.cabecalho{ 
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e0d8;
+    padding: 35px 20 px 0 20px;
+    text-align: center;
+    margin-bottom: 40 px;
+}
+
+.logo{
+    font-family: 'lora', Georgia, serif;
+    font-style: italic;
+    color: #8c7a6b;
+    font-size: 0.95rem;
+    margin-top: 5px;
+    margin-bottom: 25px;
+}
+
+.logo p{
+    font-family: 'lora', georgia, serif;
+    font-style: italic;
+    color: #bc7a6b;
+    font-size: 0.95rem;
+    margin-top: 5px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.menu{
+    border-top: 1px solid #f0ece6;
+    padding: 15px 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.menu a{
+    text-decoration: none;
+    color: #555;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    transition: color 0.3s ease;
+}
+
+.menu a:hover{
+    color: #9e3b33;
+}
+
+.livro1{
+    max-width: 780px;
+    margin: 0 auto 50px auto;
+    background-color: #ffffff;
+    padding: 40px 50px;
+    border: 1px solid #eae5dc;
+    border-radius: 4px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+}
+
+h5{
+    color: #998a7c;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+h3, h1, h2{
+    font-family: 'lora', georgia, serif;
+    color: #222222;
+    font-size: 1.55rem;
+    line-height: 1.4;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+img{
+    display: block;
+    margin: 25px auto;
+    border-radius: 4px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    max-width: 100%;
+}
+
+.ficha{
+    background-color: #faf8f5;
+    border-left: 4px solid #9e3b33;
+    padding: 20px 25px;
+    margin: 25px 0;
+    font-size: 0.95rem;
+    color: #444444;
+}
+
+.ficha p{ 
+    margin-bottom: 6px;
+}
+
+p{
+    margin-bottom: 18px;
+    text-align: justify;
+}
+
+button{
+    background-color: #9e3b33;
+    color: #ffffff;
+    border: none;
+    padding: 10px 22px;
+    font-family: 'open sans', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: radius 3px; 
+    cursor: pointer;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover{
+    background-color: #ca1406;
+}
+
+button a{
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.resenha{
+    margin-bottom: 18px;
+    text-align: justify;
+}
+
+.autora{
+    margin-top: 35px;
+    padding-top: 25px;
+    border-top: 1px solid #f0ece6;
+    text-align: center;
+}
+
+.autora h5
+.autora p{
+    text-align: center;
+}
+
+.buttom{
+    margin-top: 10px;
+}
+
+.livro1 a,
+.conteudo a,
+main a{
+    color: #9e3b33;
+    transition: color 0.3 ease;
+}
+
+.livro1 a:hover,
+.conteudo a:hover, 
+main a:hover{
+    color: #d42e22;
+}
+
+button a,
+.buttom a{
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.livro1, main, .conteudo{
+    padding: 25px 20px;
+    margin: 0 12px 35px 12px;
+}
+
+.menu{
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo h1 a{
+    font-size: 2rem;
+}
+
+.resenha p{
+    font: 'open sans', sans-serif;
+    font-size: 1rem;
+    line-height: 1.75;
+    color: #333333;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+.conteudo{
+    max-width: 780px;
+    width: 100%;
+    margin: 0 auto 50px auto;
+    background-color: #ffffff;
+    padding: 40px 50px;
+    border: 1px solid #eae5dc;
+    border-radius: 4px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+}
